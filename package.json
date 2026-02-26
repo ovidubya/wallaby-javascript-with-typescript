@@ -7,10 +7,10 @@
     "test": "test"
   },
   "dependencies": {
-    "jasmine": "^2.4.1"
+    "jasmine": "^6.0.0"
   },
   "devDependencies": {
-    "jasmine": "2.8.0",
+    "jasmine": "6.0.0",
     "typescript": "^2.6.2"
   },
   "scripts": {
